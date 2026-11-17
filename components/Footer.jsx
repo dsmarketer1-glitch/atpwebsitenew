@@ -152,7 +152,7 @@ export default function Footer({ settings }) {
             <div className="footer-cities">
                 <h4>Cities We Serve</h4>
                 <div className="footer-cities-list">
-                    {cities.map((c) => (
+                    {cities.slice(0, 18).map((c) => (
                         <Link key={c.slug} href={`/${c.slug}`}>{c.name}</Link>
                     ))}
                     <Link href="/area" className="footer-cities-more">+ More Across DFW</Link>

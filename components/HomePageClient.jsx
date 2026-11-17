@@ -272,7 +272,7 @@ export default function HomePageClient() {
                         <p style={{ color: '#fff' }}>We proudly serve homeowners across the Dallas-Fort Worth Metroplex.</p>
                     </div>
                     <div className="areas-grid fade-in">
-                        {cities.map((city) => (
+                        {cities.slice(0, 18).map((city) => (
                             <Link href={`/${city.slug}`} key={city.slug} className="area-tag"><IconMapPin size={15} /> {city.name}, TX</Link>
                         ))}
                     </div>
