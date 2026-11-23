@@ -126,8 +126,8 @@ export default function Header({ onBookNow, settings }) {
               </li>
 
               <li className={`nav-item ${openDropdown === 'restoration' ? 'open' : ''}`} onMouseLeave={closeOnLeave}>
-                {/* Parent label links to /services; the caret toggles the submenu. */}
-                <Link href="/services" onClick={() => setMobileOpen(false)}>
+                {/* Parent label links to /restoration; the caret toggles the submenu. */}
+                <Link href="/restoration" onClick={() => setMobileOpen(false)}>
                   Restoration
                   <span className="nav-arrow" onClick={(e) => { e.preventDefault(); e.stopPropagation(); toggleDropdown('restoration'); }}>
                     <IconChevronDown size={13} />
