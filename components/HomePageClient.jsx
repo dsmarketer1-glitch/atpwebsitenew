@@ -4,7 +4,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 import CTABanner from '@/components/CTABanner';
 import ReviewWidget from '@/components/ReviewWidget';
+import FAQAccordion from '@/components/FAQAccordion';
 import { cities } from '@/data/locations';
+import { generalFaqs } from '@/data/faqs';
 import { IconCheck, IconPhone, IconClock, IconUsers, IconSparkle, IconAward, IconShield, IconMapPin, IconArrowRight } from '@/components/Icons';
 
 export default function HomePageClient() {
@@ -314,6 +316,9 @@ export default function HomePageClient() {
                     </div>
                 </div>
             </section>
+
+            {/* ===== FAQ ===== */}
+            <FAQAccordion faqs={generalFaqs} />
 
             {/* ===== CTA ===== */}
             <CTABanner />

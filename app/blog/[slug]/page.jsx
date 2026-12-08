@@ -13,7 +13,9 @@ export async function generateMetadata({ params }) {
     const post = getBlogBySlug(slug);
     if (!post) return {};
     return {
-        title: `${post.title} | Anytime Plumbing 365`,
+        // Posts may set an explicit metaTitle to keep the tag short; otherwise
+        // fall back to the headline plus the brand suffix.
+        title: post.metaTitle || `${post.title} | Anytime Plumbing 365`,
         description: post.metaDescription,
         alternates: { canonical: `/blog/${slug}` },
     };

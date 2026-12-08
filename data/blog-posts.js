@@ -2,6 +2,8 @@ export const blogPosts = [
     {
         slug: 'why-your-drain-pipes-keep-clogging-and-how-to-fix-the-problem',
         title: 'Why Your Drain Pipes Keep Clogging (And How To Fix the Problem)',
+        // SEO: keep the <title> tag short — no " | Anytime Plumbing 365" suffix.
+        metaTitle: 'Why Your Drain Pipes Keep Clogging (And How To Fix the Problem)',
         date: 'February 10, 2026',
         excerpt: 'You\'re probably frustrated by your drain pipes clogging frequently, hindering daily activities. Clogs often stem from accumulated hair, soap scum, and food particles narrowing the passageway.',
         image: 'https://placehold.co/800x600/png',
