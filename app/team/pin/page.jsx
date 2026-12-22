@@ -360,6 +360,11 @@ function PinManager({ getToken, reloadKey }) {
                                 <p style={{ margin: '4px 0 0', fontSize: '12px', color: 'var(--text-light)' }}>
                                     {[p.serviceSlug, p.address].filter(Boolean).join(' · ')}
                                 </p>
+                                {p.createdAt && (
+                                    <p style={{ margin: '3px 0 0', fontSize: '12px', color: 'var(--text-light)' }}>
+                                        Posted {formatPinDate(p.createdAt)}
+                                    </p>
+                                )}
                             </div>
                             <button
                                 type="button"
@@ -397,6 +402,20 @@ function mapAuthError(err) {
         return 'Too many attempts. Please wait a moment and try again.';
     }
     return 'Sign in failed. Please try again.';
+}
+
+// Format a pin's ISO createdAt for the admin list. Admin-only — the public
+// site never receives createdAt (see lib/pins.js serializer).
+function formatPinDate(iso) {
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return '';
+    return d.toLocaleString('en-US', {
+        year: 'numeric',
+        month: 'short',
+        day: 'numeric',
+        hour: 'numeric',
+        minute: '2-digit',
+    });
 }
 
 const card = {
