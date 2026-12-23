@@ -1740,6 +1740,23 @@ ul {
   padding: 0 24px;
 }
 
+/* Let footer grid tracks/items shrink below their content's intrinsic width so
+   long unbreakable strings (email, addresses) can't blow the grid past the
+   viewport — the cause of a few-px horizontal scroll on narrow phones. */
+.footer-grid,
+.footer-mobile-container,
+.footer-col,
+.footer-brand {
+  min-width: 0;
+}
+
+.footer-email a,
+.footer-location a,
+.footer-brand p {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
 .footer-mobile-container {
   display: contents; /* Default for desktop to maintain grid structure */
 }
@@ -2469,6 +2486,23 @@ chat-widget {
   transform: translateX(0);
 }
 
+/* On phones/tablets/small laptops the content is full-width (container max is
+   1240px), so the horizontal slide-in shifts .fade-in-right past the right edge
+   and causes a few-px horizontal scroll until it animates into view. Use a
+   vertical reveal (no horizontal offset) up to that width; the horizontal
+   reveal stays on wide screens where the centered container leaves room. */
+@media (max-width: 1280px) {
+  .fade-in-left,
+  .fade-in-right {
+    transform: translateY(32px);
+  }
+
+  .fade-in-left.visible,
+  .fade-in-right.visible {
+    transform: translateY(0);
+  }
+}
+
 /* ---- Financing ---- */
 .financing-features {
   display: grid;
@@ -2795,6 +2829,14 @@ chat-widget {
     grid-template-columns: 1fr 1fr;
     gap: 20px;
     width: 100%;
+  }
+
+  /* The footer email is kept on one line on desktop; in the narrow 2-column
+     mobile footer let it wrap so it can't push the page wider than the
+     viewport (the cause of slight horizontal scroll on phones). */
+  .footer-email a {
+    display: inline;
+    white-space: normal;
   }
 
   .hero-inner {
