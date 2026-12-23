@@ -34,6 +34,9 @@ export default function Footer({ settings }) {
                         <a href="https://maps.app.goo.gl/XRxiS2yr7gf7kqo59" target="_blank" rel="noopener noreferrer" aria-label="Google My Business - Irving">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.48 10.92v3.28h4.74c-.2 1.06-.9 1.95-1.82 2.56l2.84 2.2c1.66-1.53 2.62-3.79 2.62-6.48 0-.6-.05-1.18-.15-1.72h-5.43zM4.33 13.5c-.11-.32-.17-.66-.17-1.01s.06-.69.17-1.01l-2.68-2.1c-.55 1.09-.86 2.32-.86 3.61s.31 2.52.86 3.61l2.68-2.1zM10.8 4.8c1.33 0 2.53.46 3.47 1.35l2.6-2.6C15.3 2.13 13.18 1 10.8 1c-3.9 0-7.23 2.25-8.82 5.5l2.68 2.1c.36-2.4 2.45-4.3 4.94-4.3zM10.8 19.2c-2.49 0-4.58-1.9-4.94-4.3l-2.68 2.1c1.59 3.25 4.92 5.5 8.82 5.5 2.38 0 4.5-1.13 6.07-2.95l-2.84-2.2c-.89.65-2.03 1.05-3.23 1.05z" /></svg>
                         </a>
+                        <a href="https://www.google.com/maps/place/13747+Montfort+Dr+Suite+350-305,+Dallas,+TX+75240" target="_blank" rel="noopener noreferrer" aria-label="Google My Business - North Dallas">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.48 10.92v3.28h4.74c-.2 1.06-.9 1.95-1.82 2.56l2.84 2.2c1.66-1.53 2.62-3.79 2.62-6.48 0-.6-.05-1.18-.15-1.72h-5.43zM4.33 13.5c-.11-.32-.17-.66-.17-1.01s.06-.69.17-1.01l-2.68-2.1c-.55 1.09-.86 2.32-.86 3.61s.31 2.52.86 3.61l2.68-2.1zM10.8 4.8c1.33 0 2.53.46 3.47 1.35l2.6-2.6C15.3 2.13 13.18 1 10.8 1c-3.9 0-7.23 2.25-8.82 5.5l2.68 2.1c.36-2.4 2.45-4.3 4.94-4.3zM10.8 19.2c-2.49 0-4.58-1.9-4.94-4.3l-2.68 2.1c1.59 3.25 4.92 5.5 8.82 5.5 2.38 0 4.5-1.13 6.07-2.95l-2.84-2.2c-.89.65-2.03 1.05-3.23 1.05z" /></svg>
+                        </a>
                     </div>
                 </div>
 
@@ -64,6 +67,10 @@ export default function Footer({ settings }) {
                             <a href="https://maps.app.goo.gl/uKXDcWogZcB1Gdc27" target="_blank" rel="noopener noreferrer" className="social-link-item">
                                 <span className="social-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.48 10.92v3.28h4.74c-.2 1.06-.9 1.95-1.82 2.56l2.84 2.2c1.66-1.53 2.62-3.79 2.62-6.48 0-.6-.05-1.18-.15-1.72h-5.43zM4.33 13.5c-.11-.32-.17-.66-.17-1.01s.06-.69.17-1.01l-2.68-2.1c-.55 1.09-.86 2.32-.86 3.61s.31 2.52.86 3.61l2.68-2.1zM10.8 4.8c1.33 0 2.53.46 3.47 1.35l2.6-2.6C15.3 2.13 13.18 1 10.8 1c-3.9 0-7.23 2.25-8.82 5.5l2.68 2.1c.36-2.4 2.45-4.3 4.94-4.3zM10.8 19.2c-2.49 0-4.58-1.9-4.94-4.3l-2.68 2.1c1.59 3.25 4.92 5.5 8.82 5.5 2.38 0 4.5-1.13 6.07-2.95l-2.84-2.2c-.89.65-2.03 1.05-3.23 1.05z" /></svg></span>
                                 <span className="social-text">Garland Office</span>
+                            </a>
+                            <a href="https://www.google.com/maps/place/13747+Montfort+Dr+Suite+350-305,+Dallas,+TX+75240" target="_blank" rel="noopener noreferrer" className="social-link-item">
+                                <span className="social-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.48 10.92v3.28h4.74c-.2 1.06-.9 1.95-1.82 2.56l2.84 2.2c1.66-1.53 2.62-3.79 2.62-6.48 0-.6-.05-1.18-.15-1.72h-5.43zM4.33 13.5c-.11-.32-.17-.66-.17-1.01s.06-.69.17-1.01l-2.68-2.1c-.55 1.09-.86 2.32-.86 3.61s.31 2.52.86 3.61l2.68-2.1zM10.8 4.8c1.33 0 2.53.46 3.47 1.35l2.6-2.6C15.3 2.13 13.18 1 10.8 1c-3.9 0-7.23 2.25-8.82 5.5l2.68 2.1c.36-2.4 2.45-4.3 4.94-4.3zM10.8 19.2c-2.49 0-4.58-1.9-4.94-4.3l-2.68 2.1c1.59 3.25 4.92 5.5 8.82 5.5 2.38 0 4.5-1.13 6.07-2.95l-2.84-2.2c-.89.65-2.03 1.05-3.23 1.05z" /></svg></span>
+                                <span className="social-text">North Dallas Office</span>
                             </a>
                         </div>
                     </div>
