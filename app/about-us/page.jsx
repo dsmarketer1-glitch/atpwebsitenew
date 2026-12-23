@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import CTABanner from '@/components/CTABanner';
+import AboutHeroVideo from '@/components/AboutHeroVideo';
 
 export const metadata = {
     title: 'About Us | Anytime Plumbing 365',
@@ -36,7 +37,7 @@ export default function AboutPage() {
                             </div>
                         </div>
                         <div className="content-image fade-in-right">
-                            <iframe width="100%" height="400" src="https://www.youtube.com/embed/3kgYEMIWdig?autoplay=1&mute=1&controls=0&loop=1&playlist=3kgYEMIWdig" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+                            <AboutHeroVideo />
                         </div>
                     </div>
                 </div>
